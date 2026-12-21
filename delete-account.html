@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZYRON – Account deletion</title><meta name="color-scheme" content="dark"><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#080B1A;color:#E6E9FF;line-height:1.65}
+header{padding:28px 20px;text-align:center;background:linear-gradient(135deg,#143A6B,#3B2A8F)}
+header h1{margin:0;font-size:1.7rem;letter-spacing:.5px}header p{margin:6px 0 0;color:#CFE9FF;font-size:.9rem}
+.lang{display:flex;gap:8px;justify-content:center;margin-top:14px}.lang button{border:1px solid #5B63C9;background:#171A38;color:#fff;padding:6px 16px;border-radius:20px;cursor:pointer}
+.lang button.on{background:linear-gradient(90deg,#00D4FF,#7C5CFF);border-color:transparent}
+main{max-width:760px;margin:0 auto;padding:24px 20px 60px}h2{color:#00D4FF;margin-top:32px;font-size:1.2rem}
+a{color:#7FD8FF}ul{padding-left:22px}nav{max-width:760px;margin:0 auto;padding:14px 20px 0;display:flex;flex-wrap:wrap;gap:14px;font-size:.9rem}
+.card{background:#171A38;border:1px solid #2E3370;border-radius:16px;padding:16px 18px;margin:12px 0}footer{text-align:center;color:#6D7299;font-size:.8rem;padding:20px}</style></head><body>
+<header><h1>⚡ ZYRON</h1><p id="t"></p><div class="lang"><button data-b="fr" onclick="L('fr')">Français</button><button data-b="en" onclick="L('en')">English</button></div></header>
+<div data-l="fr" hidden><nav><a href="index.html?lang=fr">Accueil</a><a href="terms.html?lang=fr">Conditions d'utilisation</a><a href="privacy.html?lang=fr">Politique de confidentialité</a><a href="delete-account.html?lang=fr">Suppression du compte</a></nav><main><p style="color:#8E93C7">Dernière mise à jour : 21 décembre 2026</p><h2>Supprimer votre compte ZYRON</h2>
+<p>Vous pouvez demander la suppression de votre compte et des données associées à tout moment.</p>
+<h2>Option 1 : dans l'application (immédiat)</h2>
+<ul><li>Ouvrez ZYRON et touchez votre nom en haut de l'écran.</li><li>Allez dans Mon profil, puis Supprimer mon compte, et confirmez.</li><li>Si vous vous êtes connecté il y a plus de 4 minutes, reconnectez-vous d'abord, puis recommencez.</li></ul>
+<h2>Option 2 : par e-mail</h2>
+<p>Si vous ne pouvez plus ouvrir l'application, écrivez à <a href="mailto:firaslabiadh2@gmail.com">firaslabiadh2@gmail.com</a> depuis l'adresse liée à votre compte, avec l'objet « Suppression de compte ZYRON ». Nous traitons la demande dans un délai de 30 jours.</p>
+<h2>Ce qui est supprimé</h2>
+<ul><li>Votre profil, votre solde, votre progression (XP, bonus, parrainage) et votre pseudo.</li><li>Vos messages de la discussion générale et votre compte d'authentification.</li><li>Votre photo de profil (stockée sur votre téléphone).</li></ul>
+<h2>Ce qui peut être conservé temporairement</h2>
+<p>Certains signalements et journaux techniques, pour la sécurité ou nos obligations légales, ainsi que les données publicitaires gérées par Google selon ses propres politiques.</p></main></div>
+<div data-l="en" hidden><nav><a href="index.html?lang=en">Home</a><a href="terms.html?lang=en">Terms of Use</a><a href="privacy.html?lang=en">Privacy Policy</a><a href="delete-account.html?lang=en">Account deletion</a></nav><main><p style="color:#8E93C7">Last updated: December 21, 2026</p><h2>Delete your ZYRON account</h2>
+<p>You can request deletion of your account and associated data at any time.</p>
+<h2>Option 1: in the app (immediate)</h2>
+<ul><li>Open ZYRON and tap your name at the top of the screen.</li><li>Go to My profile, then Delete my account, and confirm.</li><li>If you signed in more than 4 minutes ago, sign in again first, then retry.</li></ul>
+<h2>Option 2: by email</h2>
+<p>If you can no longer open the app, write to <a href="mailto:firaslabiadh2@gmail.com">firaslabiadh2@gmail.com</a> from the address linked to your account, with the subject “ZYRON account deletion”. We process requests within 30 days.</p>
+<h2>What is deleted</h2>
+<ul><li>Your profile, balance, progress (XP, bonuses, referrals) and nickname.</li><li>Your global-chat messages and your authentication account.</li><li>Your profile photo (stored on your phone).</li></ul>
+<h2>What may be kept temporarily</h2>
+<p>Some reports and technical logs, for security or legal obligations, and advertising data managed by Google under its own policies.</p></main></div>
+<footer>© ZYRON · <a href="mailto:firaslabiadh2@gmail.com">firaslabiadh2@gmail.com</a></footer>
+<script>var T={fr:'Suppression du compte',en:'Account deletion'};
+function L(l){document.documentElement.lang=l;document.getElementById('t').textContent=T[l];
+document.querySelectorAll('[data-l]').forEach(function(e){e.hidden=e.dataset.l!==l});
+document.querySelectorAll('[data-b]').forEach(function(b){b.className=b.dataset.b===l?'on':''})}
+var q=new URLSearchParams(location.search).get('lang');L(q==='fr'||q==='en'?q:(navigator.language||'en').slice(0,2)==='fr'?'fr':'en');</script></body></html>
